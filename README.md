@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0063-unique-paths-ii) |
+| [0088-merge-sorted-array](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0088-merge-sorted-array) |
 | [0130-surrounded-regions](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0130-surrounded-regions) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0198-house-robber) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0027-remove-element) |
 | [0061-rotate-list](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0061-rotate-list) |
+| [0088-merge-sorted-array](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0088-merge-sorted-array) |
 | [0143-reorder-list](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0202-happy-number) |
@@ -363,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0147-insertion-sort-list) |
 | [0368-largest-divisible-subset](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
