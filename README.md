@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0036-valid-sudoku) |
+| [0046-permutations](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0063-unique-paths-ii) |
@@ -508,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0046-permutations) |
 | [0494-target-sum](https://github.com/sarthakkotawar2303-glitch/leetcode/tree/master/0494-target-sum) |
 ## Linked List
 |  |
